@@ -1,0 +1,25 @@
+PYTHON JOT REFRENCE NOTE (Day 1)
+
+to run multiple strings but on a straight line 
+print("Hello world!\nHello world!\nHello world!") using the \n function
+
+input(prompt) function
+name = input("What is your name?")
+print(f"Hello {name}!")
+
+4KV4KSd46KDb6Q5AKCraXvLGyCCac8dNrni8dMGbpump  
+
+python variable
+Assinging data by its name variable. it can be changed and varied
+
+parse means to input 
+
+a = input("a:")
+b = input("b:")      switching the values of a&b 
+print("a:", b)
+print("b:", a)
+
+print("Welcome to the Band Name Generator.")
+street = input("What's the name of the city you grew up in?\n")
+pet = input("What's your pet's name?\n")
+print("Your band name could be " + street + " " + pet)
